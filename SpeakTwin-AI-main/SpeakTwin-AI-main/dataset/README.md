@@ -4,14 +4,14 @@
 The **SpeakTwin AI Custom Speech Dataset** is an open empirical speech and linguistic corpus designed for research into:
 - Real-time vocal delivery coaching (speech pacing, pause dynamics, stuttering, and filler detection).
 - Grammar and phrasing error classification in professional cross-cultural scenarios (technical interviews, viva presentations, executive briefings).
-- Direct acoustic and text alignment between erroneous utterances and polished reference sentences (Paired Speech Corpus).
+- Direct the acoustic and text alignment between errorneous utterances and polished reference sentences (Paired Speech Corpus).
 
 > **Current Dataset Completion Status**: **Active / In Progress (Pending Initial Acoustic Baseline)**.  
 > Uncollected audio recordings are strictly marked as `Pending Recording`. Ground truth labels require explicit human annotator verification before transitioning to `Verified`.
 
 ---
 
-## 2. Directory Structure
+## 2. **Directory Structure**
 
 ```
 speaktwin-ai/
@@ -34,7 +34,7 @@ speaktwin-ai/
 
 ---
 
-## 3. CSV Column Schemas
+## 3. **CSV Column Schemas**
 
 ### 3.1 `metadata.csv`
 Defines acoustic container parameters and processing states for each registered sample:
