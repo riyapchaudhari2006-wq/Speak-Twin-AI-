@@ -1,15 +1,13 @@
 #***SpeakTwin AI***
 ### AI-Powered Speech Analysis and Communication Improvement Platform
 
-SpeakTwin AI is an intelligent speech practice platform designed to help individuals improve their speaking and communication skills through audio analysis and AI-driven insights.
-
-The platform focuses on evaluating speech delivery, identifying areas for improvement, and helping users develop clearer, more confident communication.
+SpeakTwin AI is an intelligent speech practice platform designed to help individuals improve their speaking and communication skills through audio analysis and AI-driven insights.The platform focuses on evaluating speech delivery, identifying areas for improvement, and helping users develop clearer, more confident communication.
 
 ## **Overview**
 
 Effective communication is an essential skill in academic, professional, and personal environments. SpeakTwin AI aims to make speech improvement more accessible through technology-driven analysis and personalized feedback.
 
-## Key Features
+## **Key Features**
 
 - **Speech Recording:** Capture audio for speaking practice and evaluation.
 - **Speech Analysis:** Analyze recorded speech to understand delivery patterns.
@@ -18,7 +16,7 @@ Effective communication is an essential skill in academic, professional, and per
 - **Performance Insights:** Highlight areas that need improvement.
 - **Communication Improvement:** Support users in developing confident speaking habits.
 
-## Technology Stack
+## **Technology Stack**
 
 | Category | Technologies |
 |---|---|
