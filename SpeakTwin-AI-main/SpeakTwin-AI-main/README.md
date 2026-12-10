@@ -1,8 +1,8 @@
-SpeakTwin AI
+**SpeakTwin AI**
 
-🚀 Live Website
+🚀 **Live Website**
 
-🔗 Live Demo: "Open SpeakTwin AI" ( https://vercel.com/ai-divas/speak-twin-ai )
+🔗**Live Demo: "Open SpeakTwin AI" ( https://vercel.com/ai-divas/speak-twin-ai )**
 
 📌 About the Project
 
